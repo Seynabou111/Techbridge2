@@ -1,0 +1,28 @@
+body{
+    background: url(../TechBridge/Tech.png);
+    height: 100vh;
+    background-size: cover;
+    display: flex;
+    background-position: center;
+    justify-content: center;
+    align-items: center;
+}
+
+.contact-form{
+    background-color: beige;
+    padding: 30px;
+    width: 350px;
+    border-radius: 10px;
+    text-align: center;
+}
+button{
+    background-color: burlywood;
+    border: none;
+    padding: 10px 20px;
+    color: white;
+    border-radius: 5px;
+    cursor: pointer;
+}
+h2{
+    text-decoration: underline;
+}
